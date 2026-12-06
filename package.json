@@ -1,0 +1,16 @@
+{
+  "name": "tobi-cristina-wedding-rsvp",
+  "version": "1.0.0",
+  "description": "Wedding RSVP — Tobi & Cristina (Vercel Functions + Neon Postgres)",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.0"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
